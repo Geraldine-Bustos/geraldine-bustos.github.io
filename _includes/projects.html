@@ -1,11 +1,14 @@
 {%- if site.data.projects and site.data.projects.size > 0 -%}
 <h2>Projects</h2>
 <div class="projects">
-{%- for proj in site.data.projects -%}
-<div class="project">
-<p class="project-name">{% if proj.link != "" %}<a href="{{ proj.link }}">{{ proj.name }}</a>{% else %}{{ proj.name }}{% endif %}{% if proj.role != "" %} <span class="tag">{{ proj.role }}</span>{% endif %}</p>
-<p>{{ proj.description }}</p>
-</div>
-{%- endfor -%}
+    {%- for proj in site.data.projects -%}
+    <div class="project">
+        <p class="project-name">{% if proj.link != "" %}<a href="{{ proj.link }}">{{ proj.name }}</a>{% else %}{{
+            proj.name }}{% endif %}{% if proj.role != "" %} <span class="tag">{{ proj.role }}</span>{% endif %}</p>
+        <p>{{ proj.description }}</p>
+        {%- if proj.link != "" -%}<p class="pub-buttons"><a class="btn" href="{{ proj.link }}">Project website</a></p>
+        {%- endif -%}
+    </div>
+    {%- endfor -%}
 </div>
 {%- endif -%}
