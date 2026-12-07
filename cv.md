@@ -19,11 +19,10 @@ Political violence, civil wars, ideology, non-state actors, quantitative and qua
 
 <dl class="timeline">
   <dt>2025–2028</dt><dd>Postdoctoral Researcher and Lead, Data Collection, Department of Political Science, University of Zurich. Project <em>Decades of Peace</em>, funded by the Swiss National Science Foundation.</dd>
-  <dt>Current</dt><dd>Adjunct Lecturer, University of La Sabana</dd>
   <dt>2024–2025</dt><dd>Research Assistant, Department of Government, University of Essex. <em>Peacekeeping Dividends and Post-conflict Development</em> (ERC-selected, UKRI-funded).</dd>
   <dt>2022–2023</dt><dd>Senior Research Assistant, Department of Government, University of Essex.</dd>
-  <dt>2022</dt><dd>Research Assistant, School of Law, University of Essex. Transitional justice and the Colombian peace process.</dd>
-  <dt>2018</dt><dd>Researcher, Faculty of Law and Political Sciences, University of La Sabana.</dd>
+  <dt>2022</dt><dd>Research Assistant, School of Law, University of Essex. <em>Transitional justice and the Colombian peace process.</em></dd>
+  <dt>2018–2025</dt><dd>Researcher, Faculty of Legal, Political and International Studies, University of La Sabana.</dd>
 </dl>
 
 ## Education
