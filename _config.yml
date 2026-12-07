@@ -28,7 +28,7 @@ orcid: "https://orcid.org/0000-0002-7045-5348"   # ⚠ check this is yours
 google_scholar: "https://scholar.google.com/citations?user=rnN_ENgAAAAJ&hl=es"        # e.g. "https://scholar.google.com/citations?user=XXXX"
 university_profile: "https://www.ipz.uzh.ch/en/about-us/people/employees/gebust.html"
 university_profile_label: "UZH profile"
-linkedin: "www.linkedin.com/in/geraldine-bustos-zamora"              # e.g. "https://www.linkedin.com/in/yourname"
+linkedin: "https://www.linkedin.com/in/geraldine-bustos-zamora"              # e.g. "https://www.linkedin.com/in/yourname"
 github: ""                # e.g. "https://github.com/yourusername"
 bluesky: ""               # e.g. "https://bsky.app/profile/yourname.bsky.social"
 
