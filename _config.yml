@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────
+#  SITE SETTINGS — edit the values on the right of each colon.
+#  Keep the quotation marks. Lines starting with # are notes.
+#  After changing this file, the site takes ~2 minutes to update.
+# ─────────────────────────────────────────────────────────────
+
+# Your name and the browser-tab title
+name: "Geraldine Bustos"
+title: "Geraldine Bustos"
+
+# One-line description used by search engines and link previews
+description: "Political scientist studying ideology in civil wars and peace processes in Latin America."
+
+# Shown under your name in the profile card
+role: "Postdoctoral Researcher"
+affiliation: "Department of Political Science, University of Zurich"
+location: "Zurich, Switzerland"
+
+# Your photo: put the file in the images/ folder and write its name here
+# (e.g. "/images/profile.jpg"). A square photo works best.
+photo: "/images/profile.svg"
+
+# Links in the profile card, shown with small icons in this order.
+# Paste the full web address between the quotes.
+# Leave a value empty ("") to hide that link.
+email: "geraldine.bustoszamora@ipz.uzh.ch"
+orcid: "https://orcid.org/0000-0002-7045-5348"   # ⚠ check this is yours
+google_scholar: ""        # e.g. "https://scholar.google.com/citations?user=XXXX"
+university_profile: "https://www.ipz.uzh.ch/en/about-us/people/employees/gebust.html"
+university_profile_label: "UZH profile"
+linkedin: ""              # e.g. "https://www.linkedin.com/in/yourname"
+github: ""                # e.g. "https://github.com/yourusername"
+bluesky: ""               # e.g. "https://bsky.app/profile/yourname.bsky.social"
+
+# Your CV: put the PDF in the files/ folder with this exact name
+cv_file: "/files/CV.pdf"
+
+# Menu at the top of every page (title shown → page address)
+menu:
+  - title: "About"
+    url: "/"
+  - title: "Research"
+    url: "/research/"
+  - title: "Teaching"
+    url: "/teaching/"
+  - title: "CV"
+    url: "/cv/"
+
+# ── Technical settings: no need to change these ──
+url: ""          # e.g. "https://yourusername.github.io" (optional)
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - preview

@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────
+#  TEACHING
+#  One entry per course. Newest first. Leave "" for anything you
+#  don't want to show. "syllabus" can be a PDF in files/,
+#  e.g. /files/syllabus-conflict.pdf
+# ─────────────────────────────────────────────────────────────
+
+- course: "Adjunct Lecturer"
+  role: ""
+  institution: "University of La Sabana (taught remotely)"
+  years: "Current"
+  level: ""
+  description: ""
+  syllabus: ""
+
+- course: "Longitudinal and Panel Data Analysis"
+  role: "Teaching Assistant"
+  institution: "Essex Summer School in Social Science Data Analysis"
+  years: "Summer 2024"
+  level: ""
+  description: ""
+  syllabus: ""
+
+- course: "Violent Non-State Actors"
+  role: "Graduate Assistant Lecturer"
+  institution: "University of Essex"
+  years: "Spring 2023"
+  level: "Undergraduate"
+  description: ""
+  syllabus: ""
+
+- course: "International Relations Theory"
+  role: "Lecturer"
+  institution: "University of La Sabana"
+  years: "2019–2020"
+  level: ""
+  description: ""
+  syllabus: ""
+
+- course: "Order and Security"
+  role: "Lecturer"
+  institution: "University of La Sabana"
+  years: "2018–2019"
+  level: ""
+  description: ""
+  syllabus: ""
+
+- course: "Constitutional Law"
+  role: "Undergraduate Assistant Lecturer"
+  institution: "University of La Sabana"
+  years: "2014–2015"
+  level: ""
+  description: ""
+  syllabus: ""

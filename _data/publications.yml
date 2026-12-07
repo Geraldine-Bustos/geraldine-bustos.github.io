@@ -1,0 +1,187 @@
+# ─────────────────────────────────────────────────────────────
+#  PUBLICATIONS AND PAPERS
+#  One entry per paper. Copy an entry (from "- title" down to the
+#  line before the next "- title"), paste it, and change the text.
+#  New papers go at the TOP of their group so the newest appear first.
+#
+#  status decides which heading the paper appears under:
+#    published      → Peer-reviewed articles
+#    review         → Under review
+#    working        → Working papers
+#    chapter        → Book chapters
+#    writing        → Public writing (blogs, op-eds, media)
+#
+#  Optional fields — leave them as "" if you don't need them:
+#    authors      for co-authored work, e.g. "with Enzo Nussio"
+#    link         web page of the article (shown as the title link)
+#    doi          just the DOI itself, e.g. 10.1234/abcd.5678
+#    pdf          a PDF you put in files/, e.g. /files/bustos-2020.pdf
+#    replication  link to data and code (e.g. Dataverse, OSF, GitHub)
+#    summary      one or two sentences about the paper
+# ─────────────────────────────────────────────────────────────
+
+# ── Peer-reviewed articles ──
+
+- title: "Understanding Ideological Transformation in Rebel Organisations"
+  authors: ""
+  year: "Forthcoming"
+  venue: "Civil Wars"
+  details: ""
+  status: published
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Union between Marxism and Christianity in the National Liberation Army"
+  authors: ""
+  year: "2020"
+  venue: "Izquierdas"
+  details: "49(73), 1377–1396"
+  status: published
+  link: ""
+  doi: "10.4067/s0718-50492020000100273"
+  pdf: ""
+  replication: ""
+  summary: ""
+
+# ── Under review ──
+
+- title: "Who Speaks at the Table? Peace Negotiations and the Rhetoric of Armed Groups"
+  authors: ""
+  year: ""
+  venue: ""
+  details: ""
+  status: review
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Liberation Theology and the Longevity and Success of Armed Groups"
+  authors: "with Nazli Avdan, Shelby Davis, Abiodun Folorunsho and Michael Soules"
+  year: ""
+  venue: ""
+  details: ""
+  status: review
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+# ── Working papers ──
+
+- title: "Micro-Ideologies and Target Selection in Armed Conflict"
+  authors: ""
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Forks in the Road: Pathways from Peacekeeping to Development"
+  authors: "with Ismene Gizelis, Han Dorussen, Nihad Aboud and Fareeda Khalifa"
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Does Violence Work? Perceived Consequences and Support for Anti-Refugee Attacks"
+  authors: "with Tim Allinger"
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Sex-Disaggregated Mortality as an Indirect Measure of Violent Death"
+  authors: "with Enzo Nussio and Enrique Acosta"
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Beyond Left and Right: Negotiation and Confrontation as a Political Dimension in High-Violence Democracies"
+  authors: "with Sebastian Pantoja-Barrios"
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Measuring Patterns of Violence in Armed Groups"
+  authors: "with Nihad Aboud"
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+# ── Book chapters ──
+
+- title: "Constitutional Moments and Legitimacy of Reform Procedures"
+  authors: "with F. Pulido"
+  year: "2016"
+  venue: "Procesos legislativos y Orden Constitucional: Aproximaciones teóricas"
+  details: "93–105"
+  status: chapter
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+- title: "Deliberative Democracy and Constitutional Moment Challenges for the Post-conflict"
+  authors: ""
+  year: "2016"
+  venue: "Agenda temática de derechos humanos en el marco del posconflicto"
+  details: "51–71"
+  status: chapter
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
+
+# ── Public writing (blogs, op-eds, media) ──
+
+- title: "Does Ideology Matter to Make Peace? Lessons from Colombia and Beyond"
+  authors: ""
+  year: "2025"
+  venue: "Civil War Paths"
+  details: ""
+  status: writing
+  link: "https://www.civilwarpaths.org/does-ideology-matter-to-make-peace-lessons-from-colombia-and-beyond/"
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""

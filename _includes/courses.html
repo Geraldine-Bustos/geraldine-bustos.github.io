@@ -1,0 +1,10 @@
+<div class="courses">
+{%- for c in site.data.teaching -%}
+<div class="course">
+<p class="course-title">{{ c.course }}</p>
+<p class="course-meta"><span>{% if c.role != "" %}{{ c.role }}, {% endif %}{{ c.institution }}{% if c.level != "" %} · {{ c.level }}{% endif %}</span><span class="course-years">{{ c.years }}</span></p>
+{%- if c.description != "" -%}<p>{{ c.description }}</p>{%- endif -%}
+{%- if c.syllabus != "" -%}<p class="pub-buttons"><a class="btn" href="{{ c.syllabus | relative_url }}">Syllabus</a></p>{%- endif -%}
+</div>
+{%- endfor -%}
+</div>

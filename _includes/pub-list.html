@@ -1,0 +1,28 @@
+{%- comment -%}
+  Lists publications whose "status" matches include.status.
+  Used on the Research page — you don't need to edit this file.
+{%- endcomment -%}
+{%- assign items = site.data.publications | where: "status", include.status -%}
+{%- if items.size > 0 -%}
+<h2>{{ include.heading }}</h2>
+<ol class="pubs">
+{%- for p in items -%}
+<li class="pub">
+<p class="pub-title">{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+{%- capture meta -%}
+{%- if p.authors and p.authors != "" %} · {{ p.authors }}{% endif -%}
+{%- if p.venue and p.venue != "" %} · {% if include.status == "chapter" %}In {% endif %}<em>{{ p.venue }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %}{% endif -%}
+{%- if p.year and p.year != "" %} · {{ p.year }}{% endif -%}
+{%- endcapture -%}
+{%- assign meta = meta | remove_first: " · " | strip -%}
+{%- if meta != "" -%}<p class="pub-meta">{{ meta }}</p>{%- endif -%}
+{%- if p.summary and p.summary != "" -%}<p class="pub-summary">{{ p.summary }}</p>{%- endif -%}
+<p class="pub-buttons">
+{%- if p.pdf and p.pdf != "" -%}<a class="btn" href="{{ p.pdf | relative_url }}">PDF</a>{%- endif -%}
+{%- if p.doi and p.doi != "" -%}<a class="btn" href="https://doi.org/{{ p.doi }}">DOI</a>{%- endif -%}
+{%- if p.replication and p.replication != "" -%}<a class="btn" href="{{ p.replication }}">Data &amp; code</a>{%- endif -%}
+</p>
+</li>
+{%- endfor -%}
+</ol>
+{%- endif -%}
