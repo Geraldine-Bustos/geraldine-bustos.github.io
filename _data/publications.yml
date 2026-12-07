@@ -48,17 +48,7 @@
 
 # ── Under review ──
 
-- title: "Who Speaks at the Table? Peace Negotiations and the Rhetoric of Armed Groups"
-  authors: ""
-  year: ""
-  venue: ""
-  details: ""
-  status: review
-  link: ""
-  doi: ""
-  pdf: ""
-  replication: ""
-  summary: ""
+
 
 - title: "Liberation Theology and the Longevity and Success of Armed Groups"
   authors: "with Nazli Avdan, Shelby Davis, Abiodun Folorunsho and Michael Soules"
@@ -73,6 +63,18 @@
   summary: ""
 
 # ── Working papers ──
+
+- title: "Who Speaks at the Table? Peace Negotiations and the Rhetoric of Armed Groups"
+  authors: ""
+  year: ""
+  venue: ""
+  details: ""
+  status: working
+  link: ""
+  doi: ""
+  pdf: ""
+  replication: ""
+  summary: ""
 
 - title: "Micro-Ideologies and Target Selection in Armed Conflict"
   authors: ""
@@ -179,7 +181,7 @@
   year: "2025"
   venue: "Civil War Paths"
   details: ""
-  status: writing
+  status: 
   link: "https://www.civilwarpaths.org/does-ideology-matter-to-make-peace-lessons-from-colombia-and-beyond/"
   doi: ""
   pdf: ""

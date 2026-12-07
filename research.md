@@ -11,7 +11,7 @@ permalink: /research/
     when you publish something new — not this one).
 -->
 
-My research asks how ideas shape armed conflict and its end: why rebel groups adopt the ideologies they do, how those ideologies change, and how ideological positions — of armed groups, parties, and voters — shape the prospects for peace.
+My research asks how ideas shape armed conflict and its end. Why do rebel groups embrace the ideologies they do, and why do those ideologies change? How do armed groups speak when they sit down to negotiate? And how do the positions of parties and voters open or close the door to peace? To answer these questions, I build original datasets from rebel documents, negotiation transcripts, and historical records. I combine quantitative analysis of observational data, including text-as-data methods and dynamic item response theory (IRT) models, with survey experiments, qualitative fieldwork, and archival work.
 
 {% include projects.html %}
 

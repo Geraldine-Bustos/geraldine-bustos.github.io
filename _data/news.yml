@@ -6,17 +6,19 @@
 #  to hide the News section entirely.
 # ─────────────────────────────────────────────────────────────
 
+- date: "Dec 2026"
+  text: "Featured in the Department of Political Science's video series on research at the University of Zurich, talking about [topic]. [Watch on LinkedIn](https://www.linkedin.com/posts/politicalscience-uzh-wepz-ugcPost-7534563570609467394-X0LK/)."
+
 - date: "Oct 2026"
-  text: "Organised a pre-publication workshop at the University of Zurich."
+  text: "Co-organised a pre-publication workshop at the University of Zurich."
 
 - date: "Sep 2026"
-  text: "Organised a workshop on survey designs and survey experiments at the University of Zurich."
+  text: "Co-organised a workshop on survey designs and survey experiments at the University of Zurich."
 
 - date: "Apr 2026"
   text: "*Understanding Ideological Transformation in Rebel Organisations* accepted at *Civil Wars*."
 
-- date: "2026"
+- date: "Apr 2026"
   text: "Awarded a research grant from the Department of Political Science, University of Zurich."
 
-- date: "Sep 2025"
-  text: "Presented *Micro-Ideologies and Target Selection in Armed Conflict* at the Conflict Research Society conference in Glasgow."
+

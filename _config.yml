@@ -9,7 +9,7 @@ name: "Geraldine Bustos"
 title: "Geraldine Bustos"
 
 # One-line description used by search engines and link previews
-description: "Political scientist studying ideology in civil wars and peace processes in Latin America."
+description: "Political scientist studying ideology in civil wars, political violence and institutions."
 
 # Shown under your name in the profile card
 role: "Postdoctoral Researcher"
@@ -18,17 +18,17 @@ location: "Zurich, Switzerland"
 
 # Your photo: put the file in the images/ folder and write its name here
 # (e.g. "/images/profile.jpg"). A square photo works best.
-photo: "/images/profile.svg"
+photo: "/images/profile.jpg"
 
 # Links in the profile card, shown with small icons in this order.
 # Paste the full web address between the quotes.
 # Leave a value empty ("") to hide that link.
 email: "geraldine.bustoszamora@ipz.uzh.ch"
 orcid: "https://orcid.org/0000-0002-7045-5348"   # ⚠ check this is yours
-google_scholar: ""        # e.g. "https://scholar.google.com/citations?user=XXXX"
+google_scholar: "https://scholar.google.com/citations?user=rnN_ENgAAAAJ&hl=es"        # e.g. "https://scholar.google.com/citations?user=XXXX"
 university_profile: "https://www.ipz.uzh.ch/en/about-us/people/employees/gebust.html"
 university_profile_label: "UZH profile"
-linkedin: ""              # e.g. "https://www.linkedin.com/in/yourname"
+linkedin: "www.linkedin.com/in/geraldine-bustos-zamora"              # e.g. "https://www.linkedin.com/in/yourname"
 github: ""                # e.g. "https://github.com/yourusername"
 bluesky: ""               # e.g. "https://bsky.app/profile/yourname.bsky.social"
 

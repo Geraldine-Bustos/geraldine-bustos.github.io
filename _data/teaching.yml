@@ -5,11 +5,11 @@
 #  e.g. /files/syllabus-conflict.pdf
 # ─────────────────────────────────────────────────────────────
 
-- course: "Adjunct Lecturer"
-  role: ""
+- course: "Desafíos contemporáneos de los conflictos armados"
+  role: "Adjunct Lecturer"
   institution: "University of La Sabana (taught remotely)"
-  years: "Current"
-  level: ""
+  years: "Spring 2026"
+  level: "Graduate"
   description: ""
   syllabus: ""
 
@@ -17,7 +17,7 @@
   role: "Teaching Assistant"
   institution: "Essex Summer School in Social Science Data Analysis"
   years: "Summer 2024"
-  level: ""
+  level: "Graduate"
   description: ""
   syllabus: ""
 
@@ -33,7 +33,7 @@
   role: "Lecturer"
   institution: "University of La Sabana"
   years: "2019–2020"
-  level: ""
+  level: "Undergraduate"
   description: ""
   syllabus: ""
 
@@ -41,7 +41,7 @@
   role: "Lecturer"
   institution: "University of La Sabana"
   years: "2018–2019"
-  level: ""
+  level: "Undergraduate"
   description: ""
   syllabus: ""
 
@@ -49,6 +49,6 @@
   role: "Undergraduate Assistant Lecturer"
   institution: "University of La Sabana"
   years: "2014–2015"
-  level: ""
+  level: "Undergraduate"
   description: ""
   syllabus: ""
